@@ -1,0 +1,102 @@
+[
+  {
+    "题号": "M001-S009",
+    "查询语句": "ip=\"20.247.40.92\""
+  },
+  {
+    "题号": "M002-S004",
+    "查询语句": "ip=\"124.255.254.0/24\""
+  },
+  {
+    "题号": "M003-S002",
+    "查询语句": "domain=\"zendesk.com\""
+  },
+  {
+    "题号": "M004-S003",
+    "查询语句": "host=\"www.amazon.com\""
+  },
+  {
+    "题号": "M005-S004",
+    "查询语句": "domain=\"vpn\""
+  },
+  {
+    "题号": "M006-S002",
+    "查询语句": "country=\"GB\""
+  },
+  {
+    "题号": "M007-S007",
+    "查询语句": "country=\"KR\" && region=\"Gangwon-do\""
+  },
+  {
+    "题号": "M008-S009",
+    "查询语句": "country=\"DE\" && region=\"Bavaria\" && city=\"Munich\""
+  },
+  {
+    "题号": "M009-S008",
+    "查询语句": "asn=\"4134\""
+  },
+  {
+    "题号": "M010-S009",
+    "查询语句": "country=\"NL\" && (cloud_name=\"Amazon\" || cloud_name=\"aws\")"
+  },
+  {
+    "题号": "M011-S005",
+    "查询语句": "country=\"CN\" && region=\"Hebei\" && (cloud_name=\"Huawei\" || cloud_name=\"华为云\")"
+  },
+  {
+    "题号": "M012-S009",
+    "查询语句": "port=\"3000\""
+  },
+  {
+    "题号": "M013-S003",
+    "查询语句": "(title=\"Jenkins\" || body=\"jenkins\") && country!=\"CN\" && after=\"2026-08-01\""
+  },
+  {
+    "题号": "M014-S002",
+    "查询语句": "country=\"CN\" && protocol=\"dns\""
+  },
+  {
+    "题号": "M015-S001",
+    "查询语句": "protocol=\"socks5\""
+  },
+  {
+    "题号": "M016-S006",
+    "查询语句": "protocol=\"ssh\" && port=\"22022\""
+  },
+  {
+    "题号": "M017-S001",
+    "查询语句": "base_protocol=\"tcp\""
+  },
+  {
+    "题号": "M018-S006",
+    "查询语句": "protocol=\"snmp\""
+  },
+  {
+    "题号": "M019-S010",
+    "查询语句": "protocol=\"memcached\" && country=\"US\""
+  },
+  {
+    "题号": "M020-S005",
+    "查询语句": "protocol=\"ftp\" && base_protocol=\"tcp\""
+  },
+  {
+    "题号": "M021-S010",
+    "查询语句": "protocol=\"ssh\" && banner=\"OpenSSH_10.4\""
+  },
+  {
+    "题号": "M022-S007",
+    "查询语句": "country=\"JP\" && (app=\"Hikvision\" || product=\"Hikvision\")"
+  },
+  {
+    "题号": "M023-S002",
+    "查询语句": "(host*=\"?.?.163.com\" || host*=\"*://?.?.163.com\")"
+  },
+  {
+    "题号": "M024-S005",
+    "查询语句": "product.version=\"10.0.0\""
+  },
+  {
+    "题号": "M025-S010",
+    "查询语句": "category=\"中间件\""
+  }
+]

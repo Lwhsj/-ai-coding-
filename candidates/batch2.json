@@ -1,0 +1,102 @@
+[
+  {
+    "题号": "M026-S002",
+    "查询语句": "body=\"NoSuchUpload\""
+  },
+  {
+    "题号": "M027-S008",
+    "查询语句": "header=\"Content-Security-Policy-Report-Only\""
+  },
+  {
+    "题号": "M028-S011",
+    "查询语句": "status_code=\"308\" && type=\"subdomain\""
+  },
+  {
+    "题号": "M029-S010",
+    "查询语句": "banner=\"SSH-2.0-OpenSSH_6.1\""
+  },
+  {
+    "题号": "M030-S003",
+    "查询语句": "header=\"Set-Cookie:PHPSESSID\""
+  },
+  {
+    "题号": "M031-S009",
+    "查询语句": "js_name=\"jquery.min.js\""
+  },
+  {
+    "题号": "M032-S010",
+    "查询语句": "country=\"NL\" && city=\"Amsterdam\" && port=\"554\" && banner=\"200 OK\""
+  },
+  {
+    "题号": "M033-S003",
+    "查询语句": "cert.issuer.org=\"GlobalSign\" && cert.is_expired=false"
+  },
+  {
+    "题号": "M034-S007",
+    "查询语句": "cert.subject.cn=\"apple.com\" && domain!=\"apple.com\""
+  },
+  {
+    "题号": "M035-S010",
+    "查询语句": "cert=\"TrustAsia\""
+  },
+  {
+    "题号": "M036-S007",
+    "查询语句": "cert.subject.org=\"Alibaba\""
+  },
+  {
+    "题号": "M037-S008",
+    "查询语句": "domain=\"sohu.com\" && banner!=\"\" && banner!=\"apache\""
+  },
+  {
+    "题号": "M038-S009",
+    "查询语句": "cert=\"adobe.com\""
+  },
+  {
+    "题号": "M039-S001",
+    "查询语句": "cert.domain=\"qq.com\""
+  },
+  {
+    "题号": "M040-S011",
+    "查询语句": "cert=\"godaddy\" && cert.domain!=\"godaddy.com\""
+  },
+  {
+    "题号": "M041-S001",
+    "查询语句": "cert=\"google.com\" && is_honeypot=false && is_fraud=false"
+  },
+  {
+    "题号": "M042-S003",
+    "查询语句": "(cert.subject.cn=\"example.com\" || cert=\"example.com\")"
+  },
+  {
+    "题号": "M043-S004",
+    "查询语句": "tls.version=\"TLS 1.0\" && cert.is_expired=false"
+  },
+  {
+    "题号": "M044-S007",
+    "查询语句": "jarm=\"21d21d00021d21d00021d21d21d21dce319294781f0e12867fd06896a000ea\" && status_code=\"307\" && header=\"Content-Length: 0\""
+  },
+  {
+    "题号": "M045-S001",
+    "查询语句": "os=\"linux\""
+  },
+  {
+    "题号": "M046-S013",
+    "查询语句": "country=\"CN\" && region!=\"HK\" && region!=\"MO\" && region!=\"TW\" && type=\"subdomain\" && is_domain=false"
+  },
+  {
+    "题号": "M047-S011",
+    "查询语句": "cert.is_equal=false"
+  },
+  {
+    "题号": "M048-S001",
+    "查询语句": "country=\"CA\" && cert.is_match=false"
+  },
+  {
+    "题号": "M049-S010",
+    "查询语句": "country=\"TR\" && tls.ja3s=\"f4febc55ea12b31ae17cfb7e614afda8\""
+  },
+  {
+    "题号": "M050-S004",
+    "查询语句": "org=\"Inc\""
+  }
+]

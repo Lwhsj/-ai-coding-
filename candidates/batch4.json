@@ -1,0 +1,102 @@
+[
+  {
+    "题号": "M076-S004",
+    "查询语句": "title=\"\" && status_code=\"200\" && fid!=\"\" && icon_hash!=\"\" && host=\"admin\" && (domain*=\"*.cn\" || domain*=\"????.com\")"
+  },
+  {
+    "题号": "M077-S009",
+    "查询语句": "body=\"class=\\\"container\\\"\""
+  },
+  {
+    "题号": "M078-S009",
+    "查询语句": "body=\"\\\"exception\\\": \\\"Symfony\\\\\\\\Component\\\\\\\\ErrorHandler\\\\\\\\Error\\\\\\\\FatalError\\\"\""
+  },
+  {
+    "题号": "M079-S006",
+    "查询语句": "ip=\"40.88.0.0/16\""
+  },
+  {
+    "题号": "M080-S006",
+    "查询语句": "(ip=\"47.96.0.1\" || ip=\"47.96.0.2\" || ip=\"47.96.0.3\" || ip=\"47.96.0.4\" || ip=\"47.96.0.5\") && (port=\"80\" || port=\"443\")"
+  },
+  {
+    "题号": "M081-S011",
+    "查询语句": "app=\"Grafana\" && ((header_hash!=\"\" && body_hash!=\"\") || (header_hash!=\"\" && icon_hash!=\"\") || (header_hash!=\"\" && fid!=\"\") || (body_hash!=\"\" && icon_hash!=\"\") || (body_hash!=\"\" && fid!=\"\") || (icon_hash!=\"\" && fid!=\"\"))"
+  },
+  {
+    "题号": "M082-S001",
+    "查询语句": "(domain=\"kuaihuoyun.com\" || domain=\"wlhyos.cn\" || domain=\"wlhyos.com\" || domain=\"56ctms.com\" || domain=\"xiaokuaikeji.com\" || domain=\"zhihuiwuliu.org.cn\" || cert=\"kuaihuoyun.com\" || cert=\"wlhyos.cn\" || cert=\"wlhyos.com\" || cert=\"56ctms.com\" || cert=\"xiaokuaikeji.com\" || cert=\"zhihuiwuliu.org.cn\") && cert.is_match=true && cert.is_valid=true && cert.not_after>\"2024-01-01 00:00:00\" && cert.not_after<\"2026-08-30 18:17:49\""
+  },
+  {
+    "题号": "M083-S008",
+    "查询语句": "server=\"nginx\" && title=\"Welcome\""
+  },
+  {
+    "题号": "M084-S004",
+    "查询语句": "title=\"Grafana\" && body=\"JavaScript\""
+  },
+  {
+    "题号": "M085-S001",
+    "查询语句": "body=\"login\" && (domain=\"bet\" || domain=\"casino\" || domain=\"kasino\")"
+  },
+  {
+    "题号": "M086-S006",
+    "查询语句": "domain=\"google\" && domain!=\"google.com\" && title=\"\""
+  },
+  {
+    "题号": "M087-S009",
+    "查询语句": "(header=\"Server: Tengine\" || header=\"X-Cache: MISS\")"
+  },
+  {
+    "题号": "M088-S004",
+    "查询语句": "country=\"HK\" && server==\"Apache\" && asn!=\"4134\""
+  },
+  {
+    "题号": "M089-S010",
+    "查询语句": "app=\"HFS\" && (port=\"80\" || (port=\"8080\" && status_code=\"200\"))"
+  },
+  {
+    "题号": "M090-S008",
+    "查询语句": "header=\"Etag: \\\"6aa522a3-493\\\"\" && header=\"Content-Length: 1171\" && header=\"Accept-Ranges:\" && header=\"Cache-Control:\" && header=\"Content-Type:\" && header=\"Date:\" && header=\"Last-Modified:\" && header=\"Server:\" && header=\"Vary:\""
+  },
+  {
+    "题号": "M091-S009",
+    "查询语句": "该需求不能直接转换为FOFA搜索语句"
+  },
+  {
+    "题号": "M092-S007",
+    "查询语句": "该需求不能直接转换为FOFA搜索语句"
+  },
+  {
+    "题号": "M093-S004",
+    "查询语句": "该需求不能直接转换为FOFA搜索语句"
+  },
+  {
+    "题号": "M094-S004",
+    "查询语句": "该需求不能直接转换为FOFA搜索语句"
+  },
+  {
+    "题号": "M095-S010",
+    "查询语句": "该需求不能直接转换为FOFA搜索语句"
+  },
+  {
+    "题号": "M096-S001",
+    "查询语句": "(body=\"Jenkins-Agent-Protocols\" || banner=\"Jenkins-Agent-Protocols\" || body=\"Jenkins-Version\" || banner=\"Jenkins-Version\" || body=\"Jenkins-Session\" || banner=\"Jenkins-Session\" || body=\"Remoting-Minimum-Version\" || banner=\"Remoting-Minimum-Version\")"
+  },
+  {
+    "题号": "M097-S001",
+    "查询语句": "icon_hash=\"-1275113571\""
+  },
+  {
+    "题号": "M098-S001",
+    "查询语句": "domain=\"poliec.com\""
+  },
+  {
+    "题号": "M099-S001",
+    "查询语句": "app=\"Apache HTTP Server\""
+  },
+  {
+    "题号": "M100-S001",
+    "查询语句": "cert.issuer.cn=\"ZeroSSL ECC DV SSL CA 2\" && cert.sn=\"132577581667764526475870473477991557894\""
+  }
+]
